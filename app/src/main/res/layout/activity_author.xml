@@ -1,0 +1,7 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/paper">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" android:orientation="vertical">
+        <ImageView android:layout_width="100dp" android:layout_height="100dp" android:layout_gravity="center" android:src="@drawable/person" android:contentDescription="@string/author_name"/>
+        <TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/author"/>
+        <TextView style="@style/Copy" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4dp" android:layout_marginVertical="20dp" android:text="@string/author_text"/>
+        <Button android:id="@+id/back" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/back"/>
+    </LinearLayout></ScrollView>
